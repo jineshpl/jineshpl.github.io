@@ -5,6 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Jinesh Patel — software developer building thoughtful, reliable digital products.">
   <title>Jinesh Patel — Software Developer</title>
+  <meta property="og:title" content="Jinesh Patel — Software Developer">
+  <meta property="og:description" content="Projects in Rust, React, Node.js and Android: Bill Investigator, Voyage Views and Trading System.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jineshpl.github.io/">
+  <meta property="og:image" content="https://jineshpl.github.io/assets/bill-investigator-poster.jpg">
+  <meta name="theme-color" content="#17221c">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317221c'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial,sans-serif' font-weight='800' font-size='30' fill='%23c6f04d'%3EJP%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -35,71 +42,91 @@
       <div class="hero-orbit" aria-hidden="true">
         <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
         <div class="core"><span>DESIGN</span><b>×</b><span>CODE</span></div>
-        <span class="orbit-label label-one">React</span><span class="orbit-label label-two">Java</span><span class="orbit-label label-three">Node.js</span>
+        <span class="orbit-label label-one">Rust</span><span class="orbit-label label-two">React</span><span class="orbit-label label-three">Java</span>
       </div>
     </section>
 
     <section class="work-section" id="work">
       <div class="section-heading">
         <div><p class="eyebrow">Selected work</p><h2>Built from the system up.</h2></div>
-        <p>Two projects, two different engineering challenges: a social platform spanning the full stack, and an Android application driven by rich domain logic.</p>
+        <p>Three projects, three different engineering challenges: a local-first desktop app that checks AI output against the source, a full-stack social platform, and an Android app driven by rich domain logic.</p>
       </div>
 
-      <article class="project voyage">
+      <article class="project bill">
+        <div class="project-visual">
+          <div class="browser app-window">
+            <div class="browser-bar"><div class="browser-dots"><i></i><i></i><i></i></div><div class="browser-address">Bill Investigator</div></div>
+            <video class="demo-video" src="assets/bill-investigator-demo.mp4" poster="assets/bill-investigator-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Demo: Bill Investigator reading a sample bill and EOB and showing findings with highlighted evidence"></video>
+          </div>
+          <span class="visual-note">Rust desktop app · local AI</span>
+        </div>
+        <div class="project-copy">
+          <div class="project-number">01 / 03</div>
+          <p class="project-type">LOCAL-FIRST AI DESKTOP APP</p>
+          <h3>Bill Investigator</h3>
+          <p class="project-summary">Reads a medical bill and the insurer’s explanation of benefits with a model running on your own computer, then lists the questions worth asking: duplicate charges, totals that don’t add up, balances higher than the insurer says you owe.</p>
+          <ul class="impact-list">
+            <li><span>01</span> Every extracted fact is verified against the text on the page before any rule can use it</li>
+            <li><span>02</span> Deterministic Rust checks, an evidence viewer that highlights the source line, and letter drafting</li>
+            <li><span>03</span> An eval harness that scores local models on synthetic bills; cross-platform release builds in CI</li>
+          </ul>
+          <div class="tags"><span>Rust</span><span>egui</span><span>Ollama</span><span>LLM evaluation</span><span>Python</span></div>
+          <p class="project-private">Source is private; demo and walkthrough available on request.</p>
+        </div>
+      </article>
+
+      <article class="project voyage flip">
         <div class="project-visual">
           <div class="browser">
-            <div class="browser-bar"><div class="browser-dots"><i></i><i></i><i></i></div><div class="browser-address">voyageviews.app / explore</div></div>
-            <div class="voyage-screen">
-              <div class="vv-nav"><strong>VOYAGE<span>VIEWS</span></strong><small>Explore &nbsp; Create &nbsp; Profile</small></div>
-              <div class="travel-card main-card">
-                <div class="travel-photo photo-main"><span>VANCOUVER</span></div>
-                <div class="travel-copy"><div><b>Stanley Park</b><span>★★★★★</span></div><p>Mountains, ocean, and a perfect afternoon on the seawall.</p><small>♥ 98 &nbsp; · &nbsp; 12 comments</small></div>
-              </div>
-              <div class="travel-card mini-card"><div class="travel-photo photo-mini"></div><div><b>Find your next view</b><small>Community travel stories</small></div></div>
-            </div>
+            <div class="browser-bar"><div class="browser-dots"><i></i><i></i><i></i></div><div class="browser-address">voyage views / explore</div></div>
+            <video class="demo-video" src="assets/voyage-views-demo.mp4" poster="assets/voyage-views-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Demo: searching and filtering travel posts, signing in, liking, commenting and creating a post in Voyage Views"></video>
           </div>
           <span class="visual-note">Full-stack web application</span>
         </div>
         <div class="project-copy">
-          <div class="project-number">01 / 02</div>
+          <div class="project-number">02 / 03</div>
           <p class="project-type">SOCIAL TRAVEL PLATFORM</p>
           <h3>Voyage Views</h3>
-          <p class="project-summary">A community platform for discovering destinations and sharing travel experiences through photo reviews, ratings, comments, and profiles.</p>
+          <p class="project-summary">A community platform for discovering destinations and sharing travel experiences through photo reviews, ratings, comments and profiles.</p>
           <ul class="impact-list">
-            <li><span>01</span> Built the product across React, Express, MongoDB, and Mongoose</li>
-            <li><span>02</span> Designed authenticated user, contributor, and admin workflows</li>
-            <li><span>03</span> Integrated Cloudinary uploads, search filters, likes, and comments</li>
+            <li><span>01</span> React frontend and an Express + MongoDB API with search, filters, sorting and photo uploads</li>
+            <li><span>02</span> Session auth with role-based access for users and admins, rate limiting and hardened cookies</li>
+            <li><span>03</span> API test suite against a real database, GitHub Actions CI and a one-command Docker setup</li>
           </ul>
-          <div class="tags"><span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>REST API</span></div>
+          <div class="tags"><span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Docker</span></div>
           <a class="project-link" href="https://github.com/jineshpl/Voyage-Views" target="_blank" rel="noreferrer">View source on GitHub <span>↗</span></a>
         </div>
       </article>
 
       <article class="project trading">
         <div class="project-visual">
-          <div class="architecture">
-            <div class="arch-header"><span>TRADING SYSTEM</span><small>DOMAIN ARCHITECTURE</small></div>
-            <div class="arch-flow">
-              <div class="arch-node"><i>01</i><b>Activities</b><small>Android UI</small></div><div class="connector">→</div>
-              <div class="arch-node accent"><i>02</i><b>Managers</b><small>Use cases</small></div><div class="connector">→</div>
-              <div class="arch-node"><i>03</i><b>Entities</b><small>Domain model</small></div>
+          <div class="trading-visual">
+            <div class="phone">
+              <video class="demo-video" src="assets/trading-system-demo.mp4" poster="assets/trading-system-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Demo: signing in to Trading System, browsing and searching items, and opening an item"></video>
             </div>
-            <div class="arch-features"><span>Trade workflows</span><span>Meeting lifecycle</span><span>Undo actions</span><span>Admin controls</span></div>
-            <div class="code-lines"><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="architecture">
+              <div class="arch-header"><span>TRADING SYSTEM</span><small>DOMAIN ARCHITECTURE</small></div>
+              <div class="arch-flow arch-flow-vertical">
+                <div class="arch-node"><i>01</i><b>Activities</b><small>Android UI</small></div>
+                <div class="arch-node accent"><i>02</i><b>Managers</b><small>Use cases</small></div>
+                <div class="arch-node"><i>03</i><b>Entities</b><small>Domain model</small></div>
+              </div>
+              <div class="arch-features"><span>Trade workflows</span><span>Meetings</span><span>Undo rules</span><span>Admin controls</span></div>
+            </div>
           </div>
           <span class="visual-note">Android & object-oriented design</span>
         </div>
         <div class="project-copy">
-          <div class="project-number">02 / 02</div>
+          <div class="project-number">03 / 03</div>
           <p class="project-type">ANDROID MARKETPLACE SYSTEM</p>
           <h3>Trading System</h3>
-          <p class="project-summary">An Android marketplace that models the complete lifecycle of peer-to-peer trades—from inventory and proposals to meetings, confirmations, and administrative controls.</p>
+          <p class="project-summary">An Android marketplace that models the complete lifecycle of peer-to-peer trades, from inventory and proposals to meetings, confirmations and admin controls.</p>
           <ul class="impact-list">
-            <li><span>01</span> Structured 60+ Java classes around focused domain responsibilities</li>
-            <li><span>02</span> Applied factories, dependency injection, and observer-style updates</li>
-            <li><span>03</span> Encoded nuanced permissions, undo rules, and trade state transitions</li>
+            <li><span>01</span> 60+ Java classes layered as activities, use-case managers and domain entities</li>
+            <li><span>02</span> Trade limits, freeze and undo rules, item search and salted password hashing</li>
+            <li><span>03</span> Unit tests for the domain and an Espresso walkthrough that runs on an emulator in CI</li>
           </ul>
-          <div class="tags"><span>Java</span><span>Android</span><span>OOP</span><span>SOLID</span><span>Design Patterns</span></div>
+          <div class="tags"><span>Java</span><span>Android</span><span>OOP</span><span>JUnit</span><span>Espresso</span></div>
           <a class="project-link" href="https://github.com/jineshpl/Trading-System" target="_blank" rel="noreferrer">View source on GitHub <span>↗</span></a>
         </div>
       </article>
@@ -109,15 +136,19 @@
       <p class="eyebrow">A little more</p>
       <div class="about-grid">
         <h2>Curious about the whole product, serious about the craft.</h2>
-        <div><p>I like working where product thinking meets engineering: understanding the real problem, shaping a sensible system, and following it through to an interface people can use confidently.</p><p>My work spans full-stack web development, Android, API design, data modeling, and object-oriented architecture.</p></div>
+        <div><p>I like working where product thinking meets engineering: understanding the real problem, shaping a sensible system, and following it through to an interface people can use confidently.</p><p>My work spans desktop apps in Rust, full-stack web development, Android, API design, testing and CI, and making AI output trustworthy by checking it against its source.</p></div>
       </div>
-      <div class="skill-row" aria-label="Skills"><span>JavaScript</span><span>React</span><span>Node.js</span><span>Java</span><span>Android</span><span>MongoDB</span><span>Git</span></div>
+      <div class="skill-row" aria-label="Skills"><span>Rust</span><span>Python</span><span>JavaScript</span><span>React</span><span>Node.js</span><span>Java</span><span>Android</span><span>MongoDB</span><span>Docker</span><span>Git</span></div>
     </section>
 
     <section class="contact-section">
       <p class="eyebrow">Let’s build something useful</p>
       <h2>Have an interesting problem?</h2>
-      <a href="https://github.com/jineshpl" target="_blank" rel="noreferrer">Start a conversation on GitHub <span>↗</span></a>
+      <div class="contact-links">
+        <a href="mailto:jineshpatel170@gmail.com">jineshpatel170@gmail.com <span>↗</span></a>
+        <a href="https://linkedin.com/in/jinesh-p" target="_blank" rel="noreferrer">LinkedIn <span>↗</span></a>
+        <a href="https://github.com/jineshpl" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+      </div>
     </section>
   </main>
   <footer><span>© <span id="year"></span> Jinesh Patel</span><span>Designed & built for the web</span><a href="#top">Back to top ↑</a></footer>
