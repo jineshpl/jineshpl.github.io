@@ -294,11 +294,11 @@ h1 em {
     border-bottom: 1px solid #3a443e
 }
 
-.project.trading {
+.project.flip {
     direction: rtl
 }
 
-.project.trading>* {
+.project.flip>* {
     direction: ltr
 }
 
@@ -780,7 +780,7 @@ footer a {
         justify-self: start
     }
 
-    .project.trading {
+    .project.flip {
         direction: ltr
     }
 
@@ -897,4 +897,81 @@ footer a {
     .orbit {
         animation: none
     }
+}
+
+/* Real product demos */
+.demo-video {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #1b1b1b
+}
+
+.app-window {
+    transform: rotate(1.2deg)
+}
+
+.project-private {
+    margin-top: 26px;
+    color: #9aa59f;
+    font-size: 14px
+}
+
+.phone {
+    width: min(300px, 70%);
+    margin: 0 auto;
+    padding: 12px;
+    border-radius: 38px;
+    background: #0d1310;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, .35), inset 0 0 0 2px #2d3832;
+    transform: rotate(-1.5deg);
+    transition: .4s ease
+}
+
+.phone:hover {
+    transform: rotate(0) translateY(-5px)
+}
+
+.phone .demo-video {
+    border-radius: 28px;
+    aspect-ratio: 9 / 19;
+    object-fit: cover
+}
+
+.trading-visual {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 34px;
+    align-items: center
+}
+
+.trading-visual .architecture {
+    min-height: 0
+}
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px 34px
+}
+
+@media(max-width:900px) {
+    .trading-visual {
+        grid-template-columns: 1fr
+    }
+}
+
+.arch-flow-vertical {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px
+}
+
+.trading-visual .arch-flow-vertical {
+    margin: 28px 0
+}
+
+.trading-visual .arch-node {
+    min-height: 0
 }
